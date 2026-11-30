@@ -1,17 +1,17 @@
 Package: fluorine-artwork
-Version: 0.8.0
+Version: 0.8.1
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 1147
+Installed-Size: 1149
 Depends: qt6ct, gsettings-desktop-schemas, dconf-cli, adwaita-icon-theme, fonts-inter, fonts-jetbrains-mono
 Recommends: qt5ct
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.8.0_all.deb
-Size: 775988
-SHA256: c7e7058bf01cd7bafd3f3f4225da990f3dab6efab1f7cd3711453c89dd9bbd54
-SHA1: 5309afd867315c12de473ae0724c8ea7f858a29b
-MD5sum: c053b63aaaf3a4b0559f3f88287f8adf
+Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.8.1_all.deb
+Size: 776384
+SHA256: cecd59f6a0cf83657b2c6768d6743e7ea5483bc5282cb13bbc1904b17debbed6
+SHA1: 8aa1e50c21829bb74c5d780518a1277380da9659
+MD5sum: a2e4a0011f088726a0394ac0673ccf1d
 Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
  This package installs the visual assets and desktop defaults for FluorineOS,
  including:
@@ -31,19 +31,19 @@ Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
   - Hyprland idle, scaling, and toolkit defaults supplied by fluorine-desktop
 
 Package: fluorine-desktop
-Version: 0.15.1
+Version: 0.17.0
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 246
-Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, brightnessctl, wireplumber, jq, libnotify-bin, network-manager, bluez, blueman, power-profiles-daemon, kanshi, wdisplays, pulsemixer, pavucontrol, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec
+Installed-Size: 325
+Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, brightnessctl, brightness-udev, wireplumber, pipewire-alsa, jq, libnotify-bin, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
 Recommends: fluorine-artwork
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.15.1_all.deb
-Size: 52808
-SHA256: f2005cabb40c7c079b65e9d44778a0736c80430f3e8058fe90ee7a3c2bb3daf5
-SHA1: 24649714606196904191eb52ac6ec2262c260bb5
-MD5sum: 208946680cea04b82dd8f84c13b208f2
+Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.17.0_all.deb
+Size: 71864
+SHA256: 6d02c18e0c7a875529521c59bcf49d4d67997ee4c51d169cd06242d50d128667
+SHA1: 415b488ed33c96707bddb4b2e3caf4c2c351b688
+MD5sum: 997c1445365454830e94c8e3eec5e814
 Description: FluorineOS AMOLED Hyprland desktop environment
  FluorineOS desktop configuration for Hyprland 0.55 and later, built on a
  pure AMOLED black base with a reactive lime accent.
@@ -53,6 +53,11 @@ Description: FluorineOS AMOLED Hyprland desktop environment
  and hyprlock lock screen, hardware media and brightness key bindings,
  cliphist clipboard history, and the flr-shot, flr-keys, flr-doctor, and
  flr-onboard command line utilities.
+ .
+ Default handlers in /etc/xdg/mimeapps.list route folders, documents, images,
+ archives, audio, and video to the one application that opens them, and the
+ desktop session ships the Hyprland portal and its GTK backend so Flatpak
+ applications can open file dialogs and share a screen.
  .
  Waybar pairs its status modules with the Fluorine icon theme, Fuzzel draws
  the same icons in its application and action menus, and the settings panel
@@ -106,8 +111,9 @@ Description: FluorineOS AMOLED Hyprland desktop environment
  state. flr-config owns the editable state in ~/.config/fluorine/config.lua
  and applies it to Hyprland and hypridle.
  .
- The daily-driver utilities follow the same palette: Thunar with volume and
- archive plugins plus Tumbler thumbnails, File Roller for zip, tar, and 7z
+ The daily-driver utilities follow the same palette: mpv for video and audio
+ playback, Thunar with volume and archive plugins plus Tumbler thumbnails,
+ File Roller for zip, tar, and 7z
  archives, swayimg as the Wayland image viewer, Zathura with Poppler for
  recolored dark PDF viewing, Mousepad for plain text, and galculator as a
  floating calculator. Default MIME handlers in /etc/xdg/mimeapps.list and
