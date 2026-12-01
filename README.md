@@ -57,10 +57,8 @@ The primary key fingerprint is
 
 ## Publishing
 
-Packages are imported with `reprepro`, the `Release` metadata is signed with the
-FluorineOS archive key, and the resulting tree is committed to this repository and served
-through GitHub Pages. Pool packages and indexes are tracked in Git; local build artifacts
-are ignored.
+Packages are imported with `reprepro`, and the signed `Release` metadata is served through
+GitHub Pages.
 
 ## License
 
