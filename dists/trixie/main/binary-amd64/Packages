@@ -8,10 +8,10 @@ Recommends: qt5ct
 Priority: optional
 Section: misc
 Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.8.2_all.deb
-Size: 776460
-SHA256: 80dfb36fd869e217b83fef478f76fa1069a27ce473678f94d1211ff99930e41c
-SHA1: 64a00f8a35fcbc9aa69ae7d9644aded94f4ea000
-MD5sum: fbfeff5f7408577a787193675ccd7821
+Size: 776524
+SHA256: 30631786dbf1891f9a1e6a342bb904a858210f5babb4893e1428e142468a5b99
+SHA1: aa21d510a2f725b575ed05f8609eaea45d092160
+MD5sum: 161e55d3de418d86042fb77a75037e37
 Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
  This package installs the visual assets and desktop defaults for FluorineOS,
  including:
@@ -133,10 +133,10 @@ Installed-Size: 16
 Priority: optional
 Section: misc
 Filename: pool/main/f/fluorine-keyring/fluorine-keyring_0.0.2_all.deb
-Size: 2652
-SHA256: 50301844bc08fbf2d09885ef7c8376f79310481cb17d2e675159a9de24dbca67
-SHA1: 9b1f4869fb632c53b9b3e78e5a88661cf8974488
-MD5sum: 7b44c71662c2acb245a1b22d7fd310f8
+Size: 2648
+SHA256: 23e02b52c91e07b58ff369f1564b9f9479609f6f90639ff35593cdafb9efa933
+SHA1: 480d47c0d769aaf4841bb43f0ffe7f74731b6d98
+MD5sum: 2465193717925600fe592a359d1f73af
 Description: FluorineOS APT archive keyring and source configuration
  This package installs the FluorineOS archive GPG keyring and APT source
  definition for the official FluorineOS package repository.
