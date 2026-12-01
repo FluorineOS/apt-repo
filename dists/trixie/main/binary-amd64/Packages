@@ -1,5 +1,5 @@
 Package: fluorine-artwork
-Version: 0.8.1
+Version: 0.8.2
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
 Installed-Size: 1149
@@ -7,11 +7,11 @@ Depends: qt6ct, gsettings-desktop-schemas, dconf-cli, adwaita-icon-theme, fonts-
 Recommends: qt5ct
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.8.1_all.deb
-Size: 776384
-SHA256: cecd59f6a0cf83657b2c6768d6743e7ea5483bc5282cb13bbc1904b17debbed6
-SHA1: 8aa1e50c21829bb74c5d780518a1277380da9659
-MD5sum: a2e4a0011f088726a0394ac0673ccf1d
+Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.8.2_all.deb
+Size: 776460
+SHA256: 80dfb36fd869e217b83fef478f76fa1069a27ce473678f94d1211ff99930e41c
+SHA1: 64a00f8a35fcbc9aa69ae7d9644aded94f4ea000
+MD5sum: fbfeff5f7408577a787193675ccd7821
 Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
  This package installs the visual assets and desktop defaults for FluorineOS,
  including:
