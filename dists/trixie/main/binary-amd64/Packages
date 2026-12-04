@@ -1,17 +1,17 @@
 Package: fluorine-artwork
-Version: 0.8.2
+Version: 0.9.3
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 1149
+Installed-Size: 1472
 Depends: qt6ct, gsettings-desktop-schemas, dconf-cli, adwaita-icon-theme, fonts-inter, fonts-jetbrains-mono
 Recommends: qt5ct
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.8.2_all.deb
-Size: 776524
-SHA256: 30631786dbf1891f9a1e6a342bb904a858210f5babb4893e1428e142468a5b99
-SHA1: aa21d510a2f725b575ed05f8609eaea45d092160
-MD5sum: 161e55d3de418d86042fb77a75037e37
+Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.9.3_all.deb
+Size: 846960
+SHA256: 31d9e0203e9ee5854fa1f3f0061a2869485d272e64f29bedc5f7de65c49d26f5
+SHA1: 0873fe85bb38458cb909e2dedb014826aa8a9fbb
+MD5sum: 66bf3a803866f2e6d882225ff607bef0
 Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
  This package installs the visual assets and desktop defaults for FluorineOS,
  including:
@@ -31,22 +31,24 @@ Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
   - Hyprland idle, scaling, and toolkit defaults supplied by fluorine-desktop
 
 Package: fluorine-desktop
-Version: 0.17.0
+Version: 0.18.12
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 325
-Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, brightnessctl, brightness-udev, wireplumber, pipewire-alsa, jq, libnotify-bin, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
+Installed-Size: 517
+Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, clipman, brightnessctl, brightness-udev, wf-recorder, mesa-vulkan-drivers, fonts-noto-cjk, fcitx5, fcitx5-frontend-all, fcitx5-config-qt, fcitx5-chinese-addons, fcitx5-mozc, fcitx5-hangul, wireplumber, pipewire-alsa, jq, libnotify-bin, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
 Recommends: fluorine-artwork
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.17.0_all.deb
-Size: 71864
-SHA256: 6d02c18e0c7a875529521c59bcf49d4d67997ee4c51d169cd06242d50d128667
-SHA1: 415b488ed33c96707bddb4b2e3caf4c2c351b688
-MD5sum: 997c1445365454830e94c8e3eec5e814
+Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.12_all.deb
+Size: 102088
+SHA256: eed66e1bb8cbcfeaff0b2ecaa3502a1738efdb36b91611f2cd80e1909e52bb0f
+SHA1: fd54b4f35abea9641c6a5eb34fd231b0c8c2bfeb
+MD5sum: 2dd16b12f7c264d56e31606cb10816b0
 Description: FluorineOS AMOLED Hyprland desktop environment
  FluorineOS desktop configuration for Hyprland 0.55 and later, built on a
- pure AMOLED black base with a reactive lime accent.
+ pure AMOLED black base with a reactive lime accent. It includes a Wayland
+ screen recorder, CJK fonts and opt-in input methods, and persistent clipboard
+ selections alongside the image-aware clipboard history.
  .
  The package installs the native Lua compositor configuration, Waybar,
  Kitty, Fuzzel, and SwayNotificationCenter themes, the hypridle idle policy
@@ -126,21 +128,22 @@ Description: FluorineOS AMOLED Hyprland desktop environment
  login shows the keybinding cheat sheet once.
 
 Package: fluorine-keyring
-Version: 0.0.2
+Version: 0.0.4
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 16
+Installed-Size: 21
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-keyring/fluorine-keyring_0.0.2_all.deb
-Size: 2648
-SHA256: 23e02b52c91e07b58ff369f1564b9f9479609f6f90639ff35593cdafb9efa933
-SHA1: 480d47c0d769aaf4841bb43f0ffe7f74731b6d98
-MD5sum: 2465193717925600fe592a359d1f73af
-Description: FluorineOS APT archive keyring and source configuration
- This package installs the FluorineOS archive GPG keyring and APT source
- definition for the official FluorineOS package repository.
+Filename: pool/main/f/fluorine-keyring/fluorine-keyring_0.0.4_all.deb
+Size: 3092
+SHA256: ffe426a407f7d0f03c0b9de21e00ab2421f1fee0e484bb216890b0bad21f4d8a
+SHA1: 585bda46e1f7c2fa6d4eed9fd15181565a10abe7
+MD5sum: b7a341489f6fece4eacd5b25fcae5ad1
+Description: FluorineOS APT archive keyring, source, and origin pin
+ This package installs the FluorineOS archive GPG keyring, APT source
+ definition, and package-scoped pin for the official FluorineOS repository.
  .
  - /usr/share/keyrings/fluorineos-archive-keyring.gpg
  - /etc/apt/sources.list.d/fluorineos.sources
+ - /etc/apt/preferences.d/fluorineos.pref
 
