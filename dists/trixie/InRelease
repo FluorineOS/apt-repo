@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: FluorineOS
 Label: FluorineOS APT Repository
 Codename: trixie
-Date: Fri, 04 Dec 2026 17:43:03 UTC
+Date: Fri, 04 Dec 2026 17:51:16 UTC
 Architectures: amd64
 Components: main
 Description: Official packages for FluorineOS 0.0.1+
 MD5Sum:
- d7ceb85220826ca0f0cbe0a93e333225 8411 main/binary-amd64/Packages
- c0f2b2ef2b787d408fa9567b4660b8b1 3822 main/binary-amd64/Packages.gz
+ b73895e0aab06b9aaaa30b973a683e97 8423 main/binary-amd64/Packages
+ 24903f1099d363ccaec5d0beb7650136 3829 main/binary-amd64/Packages.gz
  c6c270602516accd106ee66e76b56918 141 main/binary-amd64/Release
 SHA1:
- f2a047d9f07f581a4ace3ed3fb7b3874724c10e6 8411 main/binary-amd64/Packages
- 119018e6ea74f257ff782be5f3072e4443aeb7be 3822 main/binary-amd64/Packages.gz
+ c23a3513f738b52200718e679e83f3bacc0a13c0 8423 main/binary-amd64/Packages
+ 7e3681fd9ed0d4e4fd66873ea927c73a5a5351c0 3829 main/binary-amd64/Packages.gz
  90ad8d84d1d461df7a03f96a08918c32dc67b263 141 main/binary-amd64/Release
 SHA256:
- ef95fe84ed8f3153bcec0a207318e2e1da186fe038afdfe6abfb37575be0ec73 8411 main/binary-amd64/Packages
- 4778e730d17a5311f83b30ca44fab954e71d042d659a66aadac3c71594bccd9b 3822 main/binary-amd64/Packages.gz
+ b1635e2f7d64f300ad2ecc9cfe05c8ca67244dceb93128a533ff3da6bd72d2ee 8423 main/binary-amd64/Packages
+ 988f71fd573241ecaf777b5e9bb48ab96ac306acbec3c10d1517281326ea36c6 3829 main/binary-amd64/Packages.gz
  4d606b50ce895a73e8b731afcba97e4de904ad829e264329b80e463a7a2bd48d 141 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTc+NEXFBFD5l+TC1UgbklVQLNiUwUCaxL7pwAKCRAgbklVQLNi
-U9tIAP4y/Xs5KBDJSHSSpEPuaiVaGckDor7c9ElHuSYv0V4B7gD+NKlTazPDaE2H
-Zd0hMEZNSKYcZ3UEViWoedY51XEmdwA=
-=62bp
+iHUEARYKAB0WIQTc+NEXFBFD5l+TC1UgbklVQLNiUwUCaxL9lAAKCRAgbklVQLNi
+UzJ7AQDVlBygzS7vS2EH8BORHTqjVV7mAC3biAKBcauICeKbMQD/Xaf3OEZmXekZ
+KaXb4pCAzzK1lAhFxHjPFLD0+MQo2gY=
+=hCFN
 -----END PGP SIGNATURE-----
