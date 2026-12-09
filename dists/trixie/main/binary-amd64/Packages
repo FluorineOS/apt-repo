@@ -1,17 +1,17 @@
 Package: fluorine-artwork
-Version: 0.9.4
+Version: 0.9.7
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 1472
+Installed-Size: 1700
 Depends: qt6ct, gsettings-desktop-schemas, dconf-cli, adwaita-icon-theme, fonts-inter, fonts-jetbrains-mono
 Recommends: qt5ct
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.9.4_all.deb
-Size: 847040
-SHA256: 21157ab8f3c41ed2ff9311c16bdea0ed872e87b14479818c76650c2eaf4c20f2
-SHA1: 2b277acc6b65a0d46f432636d9ee685abdb29e6e
-MD5sum: 3dcfb86fb7f0998dac90308012fb6ac6
+Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.9.7_all.deb
+Size: 1036508
+SHA256: 4ddf53b6a5eea8d531b03b1b30848b466235ce39dc4ed9ce6fd00d4ece7b96b9
+SHA1: 9a0e62e79fb37daa7f3879a0318fcaeb5c58a925
+MD5sum: f162c22b786ef277b70f3d9fa24a8279
 Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
  This package installs the visual assets and desktop defaults for FluorineOS,
  including:
@@ -31,19 +31,19 @@ Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
   - Hyprland idle, scaling, and toolkit defaults supplied by fluorine-desktop
 
 Package: fluorine-desktop
-Version: 0.18.14
+Version: 0.18.27
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 534
-Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, clipman, brightnessctl, brightness-udev, wf-recorder, mesa-utils, mesa-vulkan-drivers, fonts-noto-cjk, fcitx5, fcitx5-frontend-all, fcitx5-config-qt, fcitx5-chinese-addons, fcitx5-mozc, fcitx5-hangul, wireplumber, pipewire-alsa, jq, libnotify-bin, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
+Installed-Size: 615
+Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, clipman, brightnessctl, brightness-udev, wf-recorder, mesa-utils, mesa-vulkan-drivers, fonts-noto-cjk, fcitx5, fcitx5-frontend-all, fcitx5-config-qt, fcitx5-chinese-addons, fcitx5-mozc, fcitx5-hangul, wireplumber, pipewire-alsa, jq, libnotify-bin, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
 Recommends: fluorine-artwork
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.14_all.deb
-Size: 106004
-SHA256: 75dfe812e5b086fe054ebccf80e9568832a12d3442c59895bc57b382863d0393
-SHA1: eca2be32812dee55941f206eb49eff928d68714a
-MD5sum: 39a877cbb19714d2cb1ade78920b99d3
+Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.27_all.deb
+Size: 122132
+SHA256: 5b66437b4d93a332e9f926350bb62ac2780ddd816fd694a142a7a6ffca639da0
+SHA1: f5abd18ef6cbdfa6789bd4f4ae3f20ce594861ef
+MD5sum: 52832dd3f96281ea0fa86c864337595e
 Description: FluorineOS AMOLED Hyprland desktop environment
  FluorineOS desktop configuration for Hyprland 0.55 and later, built on a
  pure AMOLED black base with a reactive lime accent. It includes a Wayland
@@ -125,7 +125,7 @@ Description: FluorineOS AMOLED Hyprland desktop environment
  .
  Configuration is installed into /etc/skel/.config so that newly created
  users receive the FluorineOS desktop on first login. The first interactive
- login shows the keybinding cheat sheet once.
+ login opens the welcome window once.
 
 Package: fluorine-keyring
 Version: 0.0.4
