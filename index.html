@@ -53,7 +53,7 @@ gpg --show-keys --with-fingerprint /tmp/fluorineos-archive-keyring.asc
 # Confirm the fingerprint below, then install the key:
 gpg --dearmor --output /tmp/fluorineos-archive-keyring.gpg /tmp/fluorineos-archive-keyring.asc
 sudo install -D -m 0644 /tmp/fluorineos-archive-keyring.gpg /usr/share/keyrings/fluorineos-archive-keyring.gpg
-sudo tee /etc/apt/sources.list.d/fluorineos.sources &gt; /dev/null &lt;&lt;'EOF'
+sudo tee /etc/apt/sources.list.d/fluorineos-bootstrap.sources &gt; /dev/null &lt;&lt;'EOF'
 Types: deb
 URIs: https://fluorineos.github.io/apt-repo
 Suites: trixie
@@ -62,8 +62,10 @@ Architectures: amd64
 Signed-By: /usr/share/keyrings/fluorineos-archive-keyring.gpg
 EOF
 sudo apt update
-sudo apt install fluorine-keyring</code></pre>
-<p>After setup, <code>fluorine-keyring</code> maintains the archive keyring and source definition.</p>
+sudo apt install -y fluorine-keyring
+sudo rm -f /etc/apt/sources.list.d/fluorineos-bootstrap.sources
+sudo apt update</code></pre>
+<p>After setup, <code>fluorine-keyring</code> maintains the archive keyring and source definition, so the temporary bootstrap source can be removed.</p>
 </section>
 
 <section class="card">
