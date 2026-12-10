@@ -31,19 +31,19 @@ Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
   - Hyprland idle, scaling, and toolkit defaults supplied by fluorine-desktop
 
 Package: fluorine-desktop
-Version: 0.18.31
+Version: 0.18.32
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 695
+Installed-Size: 696
 Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, clipman, brightnessctl, brightness-udev, wf-recorder, mesa-utils, mesa-vulkan-drivers, fonts-noto-cjk, fcitx5, fcitx5-frontend-all, fcitx5-config-qt, fcitx5-chinese-addons, fcitx5-mozc, fcitx5-hangul, wireplumber, pipewire-alsa, jq, libnotify-bin, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
 Recommends: fluorine-artwork
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.31_all.deb
-Size: 136096
-SHA256: 79c052ac3b3522775977903b0792357ba150efc383dd257d3b96ebffb54fc0f9
-SHA1: 73cf25b44a5680abbac412d4bd221d053526f680
-MD5sum: f1e6ca03ae9eb00f89b080cbac1c1d1b
+Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.32_all.deb
+Size: 136212
+SHA256: 94df541978a3c26588bfd7315169fba1fd9f7dcd7d222887a047a4727d3673a9
+SHA1: 17fbe5b827d4fa858288a697a053d64b68887f03
+MD5sum: 0923ef94d54566ca87ed329a9a01fecd
 Description: FluorineOS AMOLED Hyprland desktop environment
  FluorineOS desktop configuration for Hyprland 0.55 and later, built on a
  pure AMOLED black base with a reactive lime accent. It includes a Wayland
