@@ -31,7 +31,7 @@ Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
   - Hyprland idle, scaling, and toolkit defaults supplied by fluorine-desktop
 
 Package: fluorine-desktop
-Version: 0.18.30
+Version: 0.18.31
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
 Installed-Size: 695
@@ -39,11 +39,11 @@ Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-
 Recommends: fluorine-artwork
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.30_all.deb
-Size: 135944
-SHA256: ca6d89b9e59fc5a375a945480d32477c15a49f69221e2111aebf0bff0269219a
-SHA1: 67cd4a4edb04e74b97edb1f151e208d2e4709d9a
-MD5sum: 861bcf4eac420565ee5f34953aad263a
+Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.31_all.deb
+Size: 136096
+SHA256: 79c052ac3b3522775977903b0792357ba150efc383dd257d3b96ebffb54fc0f9
+SHA1: 73cf25b44a5680abbac412d4bd221d053526f680
+MD5sum: f1e6ca03ae9eb00f89b080cbac1c1d1b
 Description: FluorineOS AMOLED Hyprland desktop environment
  FluorineOS desktop configuration for Hyprland 0.55 and later, built on a
  pure AMOLED black base with a reactive lime accent. It includes a Wayland
