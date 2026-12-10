@@ -1,17 +1,17 @@
 Package: fluorine-artwork
-Version: 0.9.7
+Version: 0.9.8
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 1700
+Installed-Size: 1706
 Depends: qt6ct, gsettings-desktop-schemas, dconf-cli, adwaita-icon-theme, fonts-inter, fonts-jetbrains-mono
 Recommends: qt5ct
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.9.7_all.deb
-Size: 1036508
-SHA256: 4ddf53b6a5eea8d531b03b1b30848b466235ce39dc4ed9ce6fd00d4ece7b96b9
-SHA1: 9a0e62e79fb37daa7f3879a0318fcaeb5c58a925
-MD5sum: f162c22b786ef277b70f3d9fa24a8279
+Filename: pool/main/f/fluorine-artwork/fluorine-artwork_0.9.8_all.deb
+Size: 1037016
+SHA256: 8b7d92643ac2209df32989e9ef12e048c30c58ca66eb6f59d375bc004537c996
+SHA1: 203c5d5122dc4fc3374546a6553fdd1400b3fc54
+MD5sum: 0be03cc418c171d279d408984814c540
 Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
  This package installs the visual assets and desktop defaults for FluorineOS,
  including:
@@ -31,19 +31,19 @@ Description: FluorineOS artwork, wallpapers, and unified toolkit defaults
   - Hyprland idle, scaling, and toolkit defaults supplied by fluorine-desktop
 
 Package: fluorine-desktop
-Version: 0.18.27
+Version: 0.18.28
 Architecture: all
 Maintainer: gowthvm <gowthamgkofficial@gmail.com>
-Installed-Size: 615
+Installed-Size: 695
 Depends: hyprland, hypridle, hyprlock, waybar, kitty, fuzzel, sway-notification-center, swaybg, grim, slurp, wl-clipboard, cliphist, clipman, brightnessctl, brightness-udev, wf-recorder, mesa-utils, mesa-vulkan-drivers, fonts-noto-cjk, fcitx5, fcitx5-frontend-all, fcitx5-config-qt, fcitx5-chinese-addons, fcitx5-mozc, fcitx5-hangul, wireplumber, pipewire-alsa, jq, libnotify-bin, gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0, network-manager, bluez, blueman, power-profiles-daemon, upower, kanshi, wdisplays, pulsemixer, pavucontrol, udisks2, qt6-wayland, xdg-desktop-portal-hyprland, xdg-desktop-portal-gtk, btrfs-progs, snapper, podman, distrobox, thunar, thunar-volman, thunar-archive-plugin, tumbler, gvfs, gvfs-backends, file-roller, unzip, zip, xz-utils, mpv, swayimg, zathura, zathura-pdf-poppler, mousepad, galculator, btop, xdg-user-dirs, qt6ct, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, flatpak, git, pkexec, polkitd, lxpolkit, sudo
 Recommends: fluorine-artwork
 Priority: optional
 Section: misc
-Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.27_all.deb
-Size: 122132
-SHA256: 5b66437b4d93a332e9f926350bb62ac2780ddd816fd694a142a7a6ffca639da0
-SHA1: f5abd18ef6cbdfa6789bd4f4ae3f20ce594861ef
-MD5sum: 52832dd3f96281ea0fa86c864337595e
+Filename: pool/main/f/fluorine-desktop/fluorine-desktop_0.18.28_all.deb
+Size: 135576
+SHA256: 1f848d5b365dadc5378c7c58e701bcdada56e2ab54e526aac515636f080c0cf3
+SHA1: 7366ff3a5635a4f57f040fd1d87bd8f58e939801
+MD5sum: b12255089b104defd1fd23581dde427c
 Description: FluorineOS AMOLED Hyprland desktop environment
  FluorineOS desktop configuration for Hyprland 0.55 and later, built on a
  pure AMOLED black base with a reactive lime accent. It includes a Wayland
